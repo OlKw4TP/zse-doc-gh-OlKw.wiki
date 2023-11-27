@@ -5,10 +5,11 @@ Link: [https://docs.oracle.com/javase/9/javadoc/javadoc-command.htm](https://doc
  To narzędzie dostarczone wraz z **JDK** przez firmę Oracle
 
 ## Użycie
-> javadoc [packages|source-files] [options][@files]
 
-> javadoc MojaKlasa.java
+``` javadoc [packages|source-files] [options][@files] ```
 
-> javadoc *.java
+``` javadoc MojaKlasa.java ```
+
+``` javadoc *.java ```
 
 ## Wynik
